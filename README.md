@@ -1,3 +1,5 @@
+[English version](README.en.md)
+
 # pre-espol-typst
 
 Compendio de ejercicios de nivelación Pre-ESPOL maquetado en **Typst**, estructurado en 6 bloques temáticos.
