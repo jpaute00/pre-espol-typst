@@ -1,17 +1,27 @@
 Copyright (c) 2026 Jonathan Paute
 
-Uso educativo y no comercial:
-Se permite usar, estudiar, copiar y adaptar el código y la plantilla Typst de
-este repositorio con fines educativos no comerciales para estudiantes y docentes.
+Origen:
+Compendio originado a partir de materiales recopilados en la etapa Pre-ESPOL
+(2020-2021) y maquetado en Typst por Jonathan Paute.
 
-Uso comercial:
-Queda prohibida la comercialización directa (venta de libros, cursos pagos o
-reempaquetado lucrativo) de este código o maquetación sin un acuerdo escrito
-previo con el autor. El uso comercial no autorizado podrá dar lugar a reclamo
-por infracción y negociación de compensación o regalías conforme a la ley
-aplicable.
+1. Uso del PDF y gráficas (pre-espol-media.zip):
+Se autoriza el uso, descarga, copia y distribución gratuita del PDF comprimido
+y sus gráficas exclusivamente con fines educativos y no comerciales para
+estudiantes y docentes. Queda expresamente prohibida su comercialización,
+venta, cobro de acceso o explotación lucrativa sin autorización escrita previa.
 
-Nota:
-Este aviso cubre exclusivamente el código, estructura y maquetación de autoría
-del repositorio; no otorga derechos sobre enunciados, exámenes o recursos de
+2. Código y plantilla Typst (main.typ, template.typ):
+El código fuente y la plantilla deben mantenerse como tales, preservando la
+atribución de autoría. Se permite su uso y adaptación con fines educativos no
+comerciales.
+
+3. Acuerdos y uso comercial:
+Cualquier uso comercial, editorial o de academias requiere acuerdo previo con
+el autor y podrá dar lugar a compensación o regalías. Para iniciativas de
+estudio o apoyo estrictamente estudiantil, el autor está abierto a acuerdos
+educativos —incluso sin cobro— bajo condiciones acordadas.
+
+4. Nota sobre terceros:
+Este aviso cubre la autoría del código, estructura y maquetación del
+repositorio; no otorga derechos sobre enunciados, exámenes o materiales de
 terceros.
