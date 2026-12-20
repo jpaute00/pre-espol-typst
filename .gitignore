@@ -1,2 +1,3 @@
 *.pdf
-*.zip
+pre-espol-bundle.zip
+!pre-espol-media.zip
